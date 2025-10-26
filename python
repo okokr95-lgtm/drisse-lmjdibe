@@ -1,0 +1,6 @@
+# drisse-lmjdibe
+print("hillo in your world ")
+
+name = input("inter your name : ")
+nuber = flaot(input("inter your favorite number : ")
+              print("you are the best ")
